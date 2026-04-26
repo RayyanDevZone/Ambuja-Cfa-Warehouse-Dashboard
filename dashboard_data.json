@@ -1,0 +1,431 @@
+{
+  "sales": [
+    {
+      "date": "2026-04-04",
+      "dealer": "JAI SHRI KRISHNA AND SONS",
+      "shipTo": "",
+      "address": "SIDDIQPUR",
+      "saleSada": 300,
+      "salePlus": 0,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 300,
+      "truckNo": "A/F",
+      "freight": "SELF"
+    },
+    {
+      "date": "2026-04-08",
+      "dealer": "J.P. AND SONS",
+      "shipTo": "ANSH",
+      "address": "GAURABADSHAHPUR",
+      "saleSada": 0,
+      "salePlus": 840,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 840,
+      "truckNo": "UP32SN5665",
+      "freight": "SELF"
+    },
+    {
+      "date": "2026-04-15",
+      "dealer": "JAI SHRI KRISHNA AND SONS",
+      "shipTo": "",
+      "address": "SIDDIQPUR",
+      "saleSada": 640,
+      "salePlus": 0,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 640,
+      "truckNo": "BR02GD5158",
+      "freight": "SELF"
+    },
+    {
+      "date": "2026-04-16",
+      "dealer": "J.P. AND SONS",
+      "shipTo": "",
+      "address": "KESHAVPUR",
+      "saleSada": 0,
+      "salePlus": 840,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 840,
+      "truckNo": "UP32SN9486",
+      "freight": "SELF"
+    },
+    {
+      "date": "2026-04-17",
+      "dealer": "JAI SHRI KRISHNA AND SONS",
+      "shipTo": "",
+      "address": "SIDDIQPUR",
+      "saleSada": 560,
+      "salePlus": 0,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 560,
+      "truckNo": "A/F",
+      "freight": "SELF"
+    },
+    {
+      "date": "2026-04-24",
+      "dealer": "JAI SHRI KRISHNA AND SONS",
+      "shipTo": "",
+      "address": "SIDDIQPUR",
+      "saleSada": 870,
+      "salePlus": 0,
+      "saleKaw": 0,
+      "saleCT": 0,
+      "total": 870,
+      "truckNo": "A/F",
+      "freight": "SELF"
+    }
+  ],
+  "missingShipTo": 5,
+  "stock": [
+    {
+      "date": "2026-04-01",
+      "totalMT": 90,
+      "totalPPCY": 1800
+    },
+    {
+      "date": "2026-04-02",
+      "totalMT": 90,
+      "totalPPCY": 1800
+    },
+    {
+      "date": "2026-04-03",
+      "totalMT": 90,
+      "totalPPCY": 1800
+    },
+    {
+      "date": "2026-04-04",
+      "totalMT": 90,
+      "totalPPCY": 1800
+    },
+    {
+      "date": "2026-04-05",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-06",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-07",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-08",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-09",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-10",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-11",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-12",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-13",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-14",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-15",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-16",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-17",
+      "totalMT": 75,
+      "totalPPCY": 1500
+    },
+    {
+      "date": "2026-04-18",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-19",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-20",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-21",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-22",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-23",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-24",
+      "totalMT": 47,
+      "totalPPCY": 940
+    },
+    {
+      "date": "2026-04-25",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-04-26",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-04-27",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-04-28",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-04-29",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-04-30",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-05-01",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-05-02",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    },
+    {
+      "date": "2026-05-03",
+      "totalMT": 3.5,
+      "totalPPCY": 70
+    }
+  ],
+  "monthlyReport": [
+    {
+      "name": "AL AMEEN INTER.",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 3,
+      "ppcy": 3,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "BAJRANG B/M",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 25,
+      "ppcy": 25,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "DURGA TRADERS",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "PRADHAN B/M",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "MAA DURGA",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "SHIV TRADING COM",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "SHREE LUXMI",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "VINDHWASANI",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "R.D ENTERPRISES",
+      "cfa": "CFA-1",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "VATSAL ENTERPRISES",
+      "cfa": "CFA-2",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "AJEET CT. AG.",
+      "cfa": "CFA-2",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "MAURYA & COM.",
+      "cfa": "CFA-2",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "JAI SHRI KRISHNA",
+      "cfa": "CFA-2",
+      "godownTotal": 118.5,
+      "sapConfirmed": 83.5,
+      "ppcy": 83.5,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "J.P. SONS",
+      "cfa": "CFA-2",
+      "godownTotal": 84,
+      "sapConfirmed": 71,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 71
+    },
+    {
+      "name": "SAI ENTERPRISES",
+      "cfa": "CFA-2",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    },
+    {
+      "name": "SHANTI B/M",
+      "cfa": "CFA-2",
+      "godownTotal": 0,
+      "sapConfirmed": 0,
+      "ppcy": 0,
+      "kawach": 0,
+      "plus": 0
+    }
+  ],
+  "grandTotals": {
+    "godownTotal": 202.5,
+    "sapTotal": 182.5,
+    "closingTotal": 34,
+    "godownPPCY": 118.5,
+    "godownKaw": 0,
+    "godownPlus": 84,
+    "sapPPCY": 111.5,
+    "sapKaw": 0,
+    "sapPlus": 71,
+    "closingPPCY": 21,
+    "closingKaw": 0,
+    "closingPlus": 13
+  },
+  "godownStock": {
+    "PPCY": 122,
+    "KAW": 0,
+    "PLUS": 84,
+    "CT": 0,
+    "total": 206
+  },
+  "sapStock": {
+    "PPCY": 136,
+    "KAW": 0,
+    "PLUS": 84,
+    "CT": 0,
+    "total": 220
+  },
+  "stockDifference": {
+    "PPCY": -14,
+    "KAW": 0,
+    "PLUS": 0,
+    "CT": 0,
+    "total": -14
+  }
+}
